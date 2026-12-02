@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.19
+
+- Fixed: the search bar could delete a space you'd just typed if you paused for a moment.
+
 ## 1.0.18
 
 - "For you": series and franchises count once, clearer reasons, fewer box sets and companion books.
