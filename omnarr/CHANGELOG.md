@@ -1,8 +1,12 @@
 # Changelog
 
+## 1.1.0
+
+- Music: albums and DJ-style recordings from your Jellyfin music libraries, playable in Omnarr's audio player. Per-account "Music" switch, off by default (admins always have it). Recordings tagged "Unknown Album" (rekordbox) are separate mixes, not one album.
+
 ## 1.0.21
 
-- Music: albums and DJ-style recordings from your Jellyfin music libraries, playable in Omnarr's audio player. Per-account "Music" switch, off by default (admins always have it).
+- Early build of the music feature; use 1.1.0.
 
 ## 1.0.20
 
