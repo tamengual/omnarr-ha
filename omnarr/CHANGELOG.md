@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.20
+
+- Fixed: wanted books with a short title ("1984", "Cosmos") grabbed textbooks, albums and comics, which piled up in your download client. A listing must now name the author or be just the title, and needs seeders.
+
 ## 1.0.19
 
 - Fixed: the search bar could delete a space you'd just typed if you paused for a moment.
