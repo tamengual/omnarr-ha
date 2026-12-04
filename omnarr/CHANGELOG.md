@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.21
+
+- Music: albums and DJ-style recordings from your Jellyfin music libraries, playable in Omnarr's audio player. Per-account "Music" switch, off by default (admins always have it).
+
 ## 1.0.20
 
 - Fixed: wanted books with a short title ("1984", "Cosmos") grabbed textbooks, albums and comics, which piled up in your download client. A listing must now name the author or be just the title, and needs seeders.
