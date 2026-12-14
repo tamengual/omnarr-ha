@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- The other half of a book: when a book is in only one format, Omnarr can keep looking for the other one (Settings → Book requests and read-alongs; off by default, with daily and open-search limits).
+- Storyteller read-alongs can start themselves inside a time window you pick, one at a time (off by default).
+- Keep-looking no longer re-downloads books it already got when the author name is garbled, and skips downloads labelled with a different volume number.
+
 ## 1.1.0
 
 - Music: albums and DJ-style recordings from your Jellyfin music libraries, playable in Omnarr's audio player. Per-account "Music" switch, off by default (admins always have it). Recordings tagged "Unknown Album" (rekordbox) are separate mixes, not one album.
