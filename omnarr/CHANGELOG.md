@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1
+
+- Keep-looking now notices a book that arrived under a longer series title (e.g. "… - Dungeon Crawler Carl, Book 8") instead of downloading it again.
+- Translated editions with no language word in the listing (e.g. an Italian subtitle) are skipped.
+
 ## 1.2.0
 
 - The other half of a book: when a book is in only one format, Omnarr can keep looking for the other one (Settings → Book requests and read-alongs; off by default, with daily and open-search limits).
