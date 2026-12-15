@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0
+
+- Storyteller read-alongs can start earlier in the evening (from a time you pick) whenever an idle check you point it at says your computers are free. The regular window works as before. Off by default.
+
 ## 1.2.1
 
 - Keep-looking now notices a book that arrived under a longer series title (e.g. "… - Dungeon Crawler Carl, Book 8") instead of downloading it again.
